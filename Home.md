@@ -8,12 +8,12 @@ La cliente cherche à centraliser la surveillance des sites et à gagner du temp
 ## Fonctionnalités : 
 Dashboard dans le langage de programmation Python : 
 
-•	Il faut une liste qui répertorie tous les sites. 
-•	Chaque site aurait des indicateurs pour différents états de fonctionnement permettant à la cliente de voir l’état d’un service dans la liste des sites. 
-•	Une autre interface permettant de pouvoir investiguer plus en profondeur un site en particulier en ligne de commande.
-•	Il faut pouvoir personnaliser les tests pour chaque site et en enregistrer la configuration.
-•	Il faut pouvoir garder en mémoire les différentes données que la cliente voudra sauvegarder.
-•	Il faut un système de notification sur le poste de travail en cas de problème et trouver un moyen pour l’application de joindre la cliente en cas d’urgence durant le weekend et la nuit.
+*•	 Il faut une liste qui répertorie tous les sites. 
+* •	Chaque site aurait des indicateurs pour différents états de fonctionnement permettant à la cliente de voir l’état d’un service dans la liste des sites. 
+* •	Une autre interface permettant de pouvoir investiguer plus en profondeur un site en particulier en ligne de commande.
+* •	Il faut pouvoir personnaliser les tests pour chaque site et en enregistrer la configuration.
+* •	Il faut pouvoir garder en mémoire les différentes données que la cliente voudra sauvegarder.
+* •	Il faut un système de notification sur le poste de travail en cas de problème et trouver un moyen pour l’application de joindre la cliente en cas d’urgence durant le weekend et la nuit.
 ## Exigence non fonctionnelle :
 •	L’application doit être sécurisée pour empêcher quelqu’un d’autre que la cliente d’accéder à des données sensibles.
 •	L’application doit pouvoir fonctionner peu importe son environnement.
