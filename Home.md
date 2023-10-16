@@ -8,12 +8,12 @@ La cliente cherche à centraliser la surveillance des sites et à gagner du temp
 ## Fonctionnalités : 
 Dashboard dans le langage de programmation Python : 
 
-*•	 Il faut une liste qui répertorie tous les sites. 
-* •	Chaque site aurait des indicateurs pour différents états de fonctionnement permettant à la cliente de voir l’état d’un service dans la liste des sites. 
-* •	Une autre interface permettant de pouvoir investiguer plus en profondeur un site en particulier en ligne de commande.
-* •	Il faut pouvoir personnaliser les tests pour chaque site et en enregistrer la configuration.
-* •	Il faut pouvoir garder en mémoire les différentes données que la cliente voudra sauvegarder.
-* •	Il faut un système de notification sur le poste de travail en cas de problème et trouver un moyen pour l’application de joindre la cliente en cas d’urgence durant le weekend et la nuit.
+*	 Il faut une liste qui répertorie tous les sites. 
+* 	Chaque site aurait des indicateurs pour différents états de fonctionnement permettant à la cliente de voir l’état d’un service dans la liste des sites. 
+* 	Une autre interface permettant de pouvoir investiguer plus en profondeur un site en particulier en ligne de commande.
+* 	Il faut pouvoir personnaliser les tests pour chaque site et en enregistrer la configuration.
+* 	Il faut pouvoir garder en mémoire les différentes données que la cliente voudra sauvegarder.
+* 	Il faut un système de notification sur le poste de travail en cas de problème et trouver un moyen pour l’application de joindre la cliente en cas d’urgence durant le weekend et la nuit.
 ## Exigence non fonctionnelle :
 •	L’application doit être sécurisée pour empêcher quelqu’un d’autre que la cliente d’accéder à des données sensibles.
 •	L’application doit pouvoir fonctionner peu importe son environnement.
@@ -31,37 +31,37 @@ D’un point de vue légal il faut évidemment que les autres clients concernés
 
 ## MVP : 
 L’application devra disposer de plusieurs fonctionnalités viables avant l’éventuel mise en service : 
-•	L’interface graphique n’est pas une priorité car la cliente est familière avec cet environnement, pour commencer le MVP serait en ligne de commande. Il pourra être développé par la suite si le produit correspond aux besoins.
-•	Liste et synchronisation de tous les sites au même endroit avec les informations sur leurs états.
-•	Le système de notification est important et nécessite d’être en place dès le déploiement au moins sur le poste de travail. 
-•	Pouvoir effectuer des tests manuellement sur chaque site en invite de commande.
+	* L’interface graphique n’est pas une priorité car la cliente est familière avec cet environnement, pour commencer le MVP serait en ligne de commande. Il pourra être développé par la suite si le produit correspond aux besoins.
+* 	Liste et synchronisation de tous les sites au même endroit avec les informations sur leurs états.
+* Le système de notification est important et nécessite d’être en place dès le déploiement au moins sur le poste de travail. 
+* 	Pouvoir effectuer des tests manuellement sur chaque site en invite de commande.
 
 ## Gestion du Projet
 ### Planning :
 
 Phase de Préparation (Semaines 1-2) 50 heures/homme
-•	Réunion de lancement du projet avec la cliente pour clarifier les objectifs et les attentes.
-•	Analyse détaillée des besoins et des fonctionnalités du projet.
-•	Planification des ressources, y compris l'affectation de l'équipe de développement.
+Réunion de lancement du projet avec la cliente pour clarifier les objectifs et les attentes.
+Analyse détaillée des besoins et des fonctionnalités du projet.
+Planification des ressources, y compris l'affectation de l'équipe de développement.
 Phase de Conception (Semaines 3-6) 150 heures/homme
-•	Conception détaillée de l'architecture de l'application.
-•	Spécification technique des composants clés.
-•	Validation de la conception avec la cliente.
+	* Conception détaillée de l'architecture de l'application.
+* 	Spécification technique des composants clés.
+* 	Validation de la conception avec la cliente.
 Phase de Développement (Semaines 7-12) 450 heures/homme
-•	Implémentation des fonctionnalités de base, y compris la liste des sites, les tests personnalisables et la gestion des données.
-•	Mise en place du système de notification.
-•	Intégration des fonctionnalités du MVP.
+	* Implémentation des fonctionnalités de base, y compris la liste des sites, les tests personnalisables et la gestion des données.
+* 	Mise en place du système de notification.
+* 	Intégration des fonctionnalités du MVP.
 Phase de Tests et de Révision (Semaines 13-16) 150 heures/homme
-•	Tests approfondis de toutes les fonctionnalités.
-•	Corrections des bogues et des problèmes de performance.
-•	Révision finale avec la cliente.
+	* Tests approfondis de toutes les fonctionnalités.
+* 	Corrections des bogues et des problèmes de performance.
+* 	Révision finale avec la cliente.
 Phase de Déploiement (Semaines 17-18) 70 heures/homme
-•	Préparation de l'environnement de production.
-•	Déploiement de l'application en ligne de commande pour le MVP.
-Phase de Suivi et de Réunions (Semaines 19 et suivantes) 50 heures/homme
-•	Lancement du MVP.
-•	Réunions de feedback bihebdomadaires avec la cliente pour discuter des résultats et des ajustements nécessaires.
-•	Développement itératif pour ajouter des fonctionnalités graphiques et d'autres améliorations, en fonction des retours de la cliente.
+	* Préparation de l'environnement de production.
+* 	Déploiement de l'application en ligne de commande pour le MVP.
+* Phase de Suivi et de Réunions (Semaines 19 et suivantes) 50 heures/homme
+	* Lancement du MVP.
+* 	Réunions de feedback bihebdomadaires avec la cliente pour discuter des résultats et des ajustements nécessaires.
+* 	Développement itératif pour ajouter des fonctionnalités graphiques et d'autres améliorations, en fonction des retours de la cliente.
 ## Réunions de Feedback :
 Conformément aux acceptations, nous tiendrons des réunions de feedback avec la cliente toutes les deux semaines. Ces réunions serviront à discuter de l'avancement du projet, des résultats obtenus et à recueillir les commentaires de la cliente pour effectuer des ajustements au fur et à mesure.
 
