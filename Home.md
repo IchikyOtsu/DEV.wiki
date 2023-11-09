@@ -19,9 +19,9 @@ Priorité : Haute
 Priorité : Moyenne
 
 ## Exigence non fonctionnelle :
-•	L’application doit être sécurisée pour empêcher quelqu’un d’autre que la cliente d’accéder à des données sensibles.
-•	L’application doit pouvoir fonctionner peu importe son environnement.
-•	L’application doit être performante pour donner les informations rapidement et de manière fiable. 
+* Une fois le développement du produit achevé, la cliente assurera la gestion des maintenances et des débogages éventuels.
+
+* La possibilité d'activer/désactiver les notifications en soirée et pendant le week-end sera laissée à la discrétion de la cliente, selon ses préférences.
 
 ## Profils Utilisateurs :
 Normalement seul la cliente devrait avoir accès à cette application, touts les autres partis seront impliquer indirectement du fait des données récupérée, liés aux sites et aux Hébergeurs.
@@ -38,31 +38,16 @@ Lors de la première itération, l'outil comprendra déjà un tableau de bord in
 
 # Gestion du Projet
 ## Planning :
+La tarification demeure sujette à ajustement, mais se situe autour de 40€ par heure de travail réalisée.
 
-Phase de Préparation (Semaines 1-2) 50 heures/homme
-Réunion de lancement du projet avec la cliente pour clarifier les objectifs et les attentes.
-Analyse détaillée des besoins et des fonctionnalités du projet.
-Planification des ressources, y compris l'affectation de l'équipe de développement.
-Phase de Conception (Semaines 3-6) 150 heures/homme
-	* Conception détaillée de l'architecture de l'application.
-* 	Spécification technique des composants clés.
-* 	Validation de la conception avec la cliente.
-Phase de Développement (Semaines 7-12) 450 heures/homme
-	* Implémentation des fonctionnalités de base, y compris la liste des sites, les tests personnalisables et la gestion des données.
-* 	Mise en place du système de notification.
-* 	Intégration des fonctionnalités du MVP.
-Phase de Tests et de Révision (Semaines 13-16) 150 heures/homme
-	* Tests approfondis de toutes les fonctionnalités.
-* 	Corrections des bogues et des problèmes de performance.
-* 	Révision finale avec la cliente.
-Phase de Déploiement (Semaines 17-18) 70 heures/homme
-	* Préparation de l'environnement de production.
-* 	Déploiement de l'application en ligne de commande pour le MVP.
-* Phase de Suivi et de Réunions (Semaines 19 et suivantes) 50 heures/homme
-	* Lancement du MVP.
-* 	Réunions de feedback bihebdomadaires avec la cliente pour discuter des résultats et des ajustements nécessaires.
-* 	Développement itératif pour ajouter des fonctionnalités graphiques et d'autres améliorations, en fonction des retours de la cliente.
+Voici une estimation des heures de travail :
+
+- Analyse des besoins et conception : 100h
+- Développement : 50h
+- Tests et déploiement : 55h
+
+Total d'heure : 205 heures
+Estimation du budget total : 8200 €
+
 ## Réunions de Feedback :
-Conformément aux acceptations, nous tiendrons des réunions de feedback avec la cliente toutes les deux semaines. Ces réunions serviront à discuter de l'avancement du projet, des résultats obtenus et à recueillir les commentaires de la cliente pour effectuer des ajustements au fur et à mesure.
-
-Total 920Heures/homme  avec un tarif de 50 euro par heure.
+Conformément aux acceptations, nous tiendrons des réunions de feedback avec la cliente toutes les deux semaines. Ces réunions serviront à discuter de l'avancement du projet, des résultats obtenus et à recueillir les commentaires de la cliente pour effectuer des ajustements au fur et à mesure. L'équipe travaillant sur le projet tiendra quand à elle des réunions hebdomadaires dans le but une approche Agile.
