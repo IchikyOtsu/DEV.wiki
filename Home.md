@@ -2,7 +2,7 @@
 ### Client : Mme Géraldine Durant
 La cliente est une développeuse Full Stack qui Travaille pour plusieurs petites entreprises dans le développement et la maintenance. La cliente s’occupe de la maintenance de plusieurs sites sur différents hébergeurs.
 ## Parties prenantes : 
-La cliente Mme Durant, moi, éventuellement les clients des sites développés par Mme Durant. 
+La cliente Mme Durant, le prestataire : L'EPHEC, éventuellement les clients des sites développés par Mme Durant. 
 ## Besoins : 
 La cliente cherche à centraliser la surveillance des sites et à gagner du temps dans la gestion de la maintenance entre les différents hébergeurs. 
 ## Fonctionnalités : 
