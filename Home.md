@@ -28,10 +28,13 @@ Normalement seul la cliente devrait avoir accès à cette application, touts les
 
 
 ## Contraintes : 
-La maintenance demande du temps à la cliente car chaque site est sur un hébergeur différent ce qui ne lui laisse plus de temps pour s’adonner au développement et cela limite fortement sa base de clients potentiels. 
+* Les sites élaborés peuvent varier en nature, que ce soit des sites statiques, dynamiques ou fondés sur des systèmes de gestion de contenu (CMS).
 
-Les sites peuvent êtres de natures différentes et l’application doit pouvoir prendre en charge ses différences.
-D’un point de vue légal il faut évidemment que les autres clients concernés par les sites soient d’accord et au courant avec le fait que la maintenance sera en partie surveillée et gérée par une application.
+* Les tests effectués peuvent différer pour chaque site.
+
+* L'exploration d'un site spécifique se réalisera au moyen d'une interface en ligne de commande.
+
+* Le développement du produit sera effectué en utilisant le langage de programmation Python.
 
 ## MVP : 
 Lors de la première itération, l'outil comprendra déjà un tableau de bord initial présentant quelques sites et leurs indicateurs d'état. De plus, une première version de l'interface en ligne de commande sera disponible, permettant de vérifier la fonctionnalité des sites.
