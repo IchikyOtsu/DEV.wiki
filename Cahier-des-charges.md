@@ -1,4 +1,3 @@
-# Cahier des charges
 ### Client : Mme Géraldine Durant
 La cliente est une développeuse Full Stack qui Travaille pour plusieurs petites entreprises dans le développement et la maintenance. La cliente s’occupe de la maintenance de plusieurs sites sur différents hébergeurs.
 ## Parties prenantes : 
