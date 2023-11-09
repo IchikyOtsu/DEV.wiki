@@ -7,16 +7,12 @@ La cliente Mme Durant, le prestataire : L'EPHEC, éventuellement les clients des
 La cliente cherche à centraliser la surveillance des sites et à gagner du temps dans la gestion de la maintenance entre les différents hébergeurs. 
 ## Fonctionnalités : 
 * **Liste des sites** : Madame Durant a la possibilité de consulter une liste exhaustive des sites de ses clients grâce à un tableau de bord. Chaque site est associé à un indicateur d'état, permettant de déterminer s'il fonctionne correctement ou s'il nécessite une intervention.
-Priorité : Haute
 
 * **Indicateurs de performances** : En cas de dysfonctionnement d'un site, Madame Durant dispose d'indicateurs de performances qui fournissent des indices sur les problèmes potentiels. Ces indicateurs permettent d'identifier les éventuels soucis liés au chargement de la page, au code, au serveur ou à la connectivité IP.
-Priorité : Moyenne
 
 * **Investigation d'un site** : Madame Durant a la capacité d'effectuer des investigations approfondies sur un site spécifique à l'aide d'une interface en ligne de commande. Cette interface lui offre un aperçu de l'état du site, des ports ouverts sur le serveur, ainsi que du temps de chargement de la page d'accueil. De plus, elle peut configurer des tests spécifiques pour chaque site et définir les données à conserver dans l'historique des performances et de la disponibilité.
-Priorité : Haute
 
 * **Système de notifications** : En cas de problème sur l'un de ses sites, Madame Durant reçoit une notification sur son poste de travail principal. En cas d'urgence, elle est directement alertée par SMS, lui assurant une réactivité immédiate.
-Priorité : Moyenne
 
 ## Exigence non fonctionnelle :
 * Une fois le développement du produit achevé, la cliente assurera la gestion des maintenances et des débogages éventuels.
