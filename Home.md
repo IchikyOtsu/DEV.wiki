@@ -30,14 +30,10 @@ Les sites peuvent êtres de natures différentes et l’application doit pouvoir
 D’un point de vue légal il faut évidemment que les autres clients concernés par les sites soient d’accord et au courant avec le fait que la maintenance sera en partie surveillée et gérée par une application.
 
 ## MVP : 
-L’application devra disposer de plusieurs fonctionnalités viables avant l’éventuel mise en service : 
-	* L’interface graphique n’est pas une priorité car la cliente est familière avec cet environnement, pour commencer le MVP serait en ligne de commande. Il pourra être développé par la suite si le produit correspond aux besoins.
-* 	Liste et synchronisation de tous les sites au même endroit avec les informations sur leurs états.
-* Le système de notification est important et nécessite d’être en place dès le déploiement au moins sur le poste de travail. 
-* 	Pouvoir effectuer des tests manuellement sur chaque site en invite de commande.
+Lors de la première itération, l'outil comprendra déjà un tableau de bord initial présentant quelques sites et leurs indicateurs d'état. De plus, une première version de l'interface en ligne de commande sera disponible, permettant de vérifier la fonctionnalité des sites.
 
-## Gestion du Projet
-### Planning :
+# Gestion du Projet
+## Planning :
 
 Phase de Préparation (Semaines 1-2) 50 heures/homme
 Réunion de lancement du projet avec la cliente pour clarifier les objectifs et les attentes.
