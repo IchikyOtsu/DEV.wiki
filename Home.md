@@ -6,14 +6,23 @@ La cliente Mme Durant, moi, éventuellement les clients des sites développés p
 ## Besoins : 
 La cliente cherche à centraliser la surveillance des sites et à gagner du temps dans la gestion de la maintenance entre les différents hébergeurs. 
 ## Fonctionnalités : 
-Dashboard dans le langage de programmation Python : 
+* Liste des sites : Madame Durant a la possibilité de consulter une liste exhaustive des sites de ses clients grâce à un tableau de bord. Chaque site est associé à un indicateur d'état, permettant de déterminer s'il fonctionne correctement ou s'il nécessite une intervention.
+Priorité : Haute
 
-*	 Il faut une liste qui répertorie tous les sites. 
-* 	Chaque site aurait des indicateurs pour différents états de fonctionnement permettant à la cliente de voir l’état d’un service dans la liste des sites. 
-* 	Une autre interface permettant de pouvoir investiguer plus en profondeur un site en particulier en ligne de commande.
-* 	Il faut pouvoir personnaliser les tests pour chaque site et en enregistrer la configuration.
-* 	Il faut pouvoir garder en mémoire les différentes données que la cliente voudra sauvegarder.
-* 	Il faut un système de notification sur le poste de travail en cas de problème et trouver un moyen pour l’application de joindre la cliente en cas d’urgence durant le weekend et la nuit.
+* Indicateurs de performances
+En cas de dysfonctionnement d'un site, Madame Durant dispose d'indicateurs de performances qui fournissent des indices sur les problèmes potentiels. Ces indicateurs permettent d'identifier les éventuels soucis liés au chargement de la page, au code, au serveur ou à la connectivité IP.
+
+Priorité : Moyenne
+
+* Investigation d'un site
+Madame Durant a la capacité d'effectuer des investigations approfondies sur un site spécifique à l'aide d'une interface en ligne de commande. Cette interface lui offre un aperçu de l'état du site, des ports ouverts sur le serveur, ainsi que du temps de chargement de la page d'accueil. De plus, elle peut configurer des tests spécifiques pour chaque site et définir les données à conserver dans l'historique des performances et de la disponibilité.
+
+Priorité : Haute
+
+* Système de notifications : En cas de problème sur l'un de ses sites, Madame Durant reçoit une notification sur son poste de travail principal. En cas d'urgence, elle est directement alertée par SMS, lui assurant une réactivité immédiate.
+
+Priorité : Moyenne
+
 ## Exigence non fonctionnelle :
 •	L’application doit être sécurisée pour empêcher quelqu’un d’autre que la cliente d’accéder à des données sensibles.
 •	L’application doit pouvoir fonctionner peu importe son environnement.
