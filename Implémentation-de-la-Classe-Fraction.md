@@ -1,0 +1,33 @@
+#### Spécification et implémentation de la Classe
+La classe `Fraction` a été conçue pour fournir une représentation rigoureuse des fractions en mathématiques. Pour plus de détails sur la spécification, veuillez consulter [Spécification et implémentation de la Classe Fractions](https://github.com/IchikyOtsu/DEV/blob/main/classeFraction.py).
+
+#### Commentaires sur l'Implémentation
+Voici quelques commentaires détaillés sur cette implémentation :
+
+1. **Gestion des Dénominateurs Nuls** : 
+   - La classe `Fraction` gère de manière proactive les dénominateurs nuls en levant une `ZeroDivisionError` si le dénominateur est zéro lors de l'initialisation d'une fraction. 
+
+2. **Réduction Automatique des Fractions** : 
+   - L'implémentation inclut une réduction automatique des fractions à leur forme la plus simple. Cela est réalisé en calculant le plus grand commun diviseur (PGCD) du numérateur et du dénominateur, et en les divisant ensuite par ce PGCD.
+
+3. **Encapsulation et Propriétés** : 
+   - La classe utilise l'encapsulation en définissant le numérateur et le dénominateur comme des propriétés privées. 
+
+4. **Surcharge des Opérateurs** : 
+   - La classe surcharge plusieurs opérateurs (`+`, `-`, `*`, `/`, `**`, etc.) pour permettre des opérations mathématiques entre les instances de `Fraction`. 
+
+5. **Gestion des Types dans les Opérations** : 
+   - Dans chaque méthode surchargée, il y a une vérification du type pour s'assurer que l'autre opérande est également une instance de `Fraction`. 
+
+6. **Représentations Textuelles** : 
+   - La méthode `__str__` fournit une représentation textuelle simplifiée de la fraction, et une méthode supplémentaire `as_mixed_number` est implémentée pour exprimer la fraction sous forme de nombre mixte. 
+
+7. **Méthodes de Vérification des Propriétés des Fractions** : 
+   - Des méthodes supplémentaires comme `is_zero`, `is_integer`, `is_proper`, `is_unit`, et `is_adjacent_to` sont fournies pour examiner différentes propriétés des fractions. 
+
+8. **Gestion des Exceptions et des Erreurs** :
+   - La classe inclut des blocs de gestion des exceptions pour certaines méthodes, garantissant que les erreurs sont gérées de manière appropriée et que des messages d'erreur utiles sont fournis.
+
+#### Ressources Complémentaires
+- [Code classe fraction](https://github.com/IchikyOtsu/DEV/blob/main/classeFraction.py)
+- [Main() et test de la classe](https://github.com/IchikyOtsu/DEV/blob/main/main.py)
