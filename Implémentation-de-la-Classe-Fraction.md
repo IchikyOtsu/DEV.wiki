@@ -34,10 +34,10 @@ Commentaire du premier passage le 12-12-23 :
 * Théorie : Revoir héritage et surcharge de méthodes.
 
 1. Modification des spécification : 
-* Dans `init` modification des spécification pour enlever les informations inutiles, comme les cas de figures gérée par une exception. (`with 0 as default value, and den is a non-zero integer with 1 as default value; both are immutable`) 
+* Dans `init` et autres, modification des spécification pour enlever les informations inutiles, comme les cas de figures gérée par une exception. Ajout des exception dans les specs. [Lien du commit](https://github.com/IchikyOtsu/DEV/commit/cbe7b41ff421bf6d75fc3cf86872a56e7908e003)
 
 2. Suppression des setters : 
-* Les setters ne sont pas nécessaire car cela peut mener à des états inconsistants, surtout si on décide de mettre un zero au dénominateur ou de mettre une fonction non réduite.
+* Les setters ne sont pas nécessaire car cela peut mener à des états inconsistants, surtout si on décide de mettre un zero au dénominateur ou de mettre une fonction non réduite. [Lien du commit](https://github.com/IchikyOtsu/DEV/commit/6bf30bb2014cc8532cca3ed35bd9fe074f9f8034)
 
 
 
