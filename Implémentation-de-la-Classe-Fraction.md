@@ -34,7 +34,12 @@ Commentaire du premier passage le 12-12-23 :
 * Théorie : Revoir héritage et surcharge de méthodes.
 
 1. Modification des spécification : 
-* Dans `init` modification des spécification pour enlever les informations inutiles, comme les cas de figures gérée par une exception. (`with 0 as default value, and den is a non-zero integer with 1 as default value; both are immutable`)
+* Dans `init` modification des spécification pour enlever les informations inutiles, comme les cas de figures gérée par une exception. (`with 0 as default value, and den is a non-zero integer with 1 as default value; both are immutable`) 
+
+2. Suppression des setters : 
+* Les setters ne sont pas nécessaire car cela peut mener à des états inconsistants, surtout si on décide de mettre un zero au dénominateur ou de mettre une fonction non réduite.
+
+
 
 #### Ressources Complémentaires
 - [Code classe fraction](https://github.com/IchikyOtsu/DEV/blob/main/classeFraction.py)
