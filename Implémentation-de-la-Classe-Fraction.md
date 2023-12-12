@@ -25,8 +25,13 @@ Voici quelques commentaires détaillés sur cette implémentation :
 7. **Méthodes de Vérification des Propriétés des Fractions** : 
    - Des méthodes supplémentaires comme `is_zero`, `is_integer`, `is_proper`, `is_unit`, et `is_adjacent_to` sont fournies pour examiner différentes propriétés des fractions. 
 
-8. **Gestion des Exceptions et des Erreurs** :
-   - La classe inclut des blocs de gestion des exceptions pour certaines méthodes, garantissant que les erreurs sont gérées de manière appropriée et que des messages d'erreur utiles sont fournis.
+#### Modifications : 
+Commentaire du premier passage le 12-12-23 : 
+* Si un cas de figure est géré par une exception, il ne doit pas être interdit par la précondition
+* Tu n'as pas indiqué les exceptions dans tes specs
+* Setter : Est-ce nécessaire/intéressant dans ce cadre-ci?
+* Specs opérations : Ok, sauf truediv qui n'a pas la division par zéro dans la spec.
+* Théorie : Revoir héritage et surcharge de méthodes.
 
 #### Ressources Complémentaires
 - [Code classe fraction](https://github.com/IchikyOtsu/DEV/blob/main/classeFraction.py)
