@@ -1,33 +1,37 @@
 ## Projet OS
-* Nom du Projet : Projet OS
-* Nom de l'équipe : Merced'OS
-* Description : Le but du projet consiste à simuler un championnat de formule 1 en C sous linux. Le projet est né avec objectif de prouver que nous savons utiliser la théorie vue en cours dans le cadre d'un projet pratique. 
 
-## Informations sur le Repository
-URL du Repository : [Ici](https://github.com/IchikyOtsu/Merced-os/tree/Programme)
-Contributeurs : 
-* [Alois Charlier](https://github.com/Alocrl)
-* [gaëtan carbonnelle](https://github.com/gaggaetan)
-* [Noel junior yando](https://github.com/Yanstart)
+### Détails du Projet
+- **Nom du Projet** : Projet OS
+- **Nom de l'Équipe** : Merced'OS
+- **Description** : Notre projet vise à simuler un championnat de Formule 1 en C sous Linux. Il a été initié pour démontrer notre capacité à appliquer la théorie apprise en cours dans un contexte de projet pratique.
 
-## Workflow et Utilisation du Repository
-La branche codeProg est la branche avec le code fonctionnel, comme au moment du projet nous n'avions pas beaucoup d'expérience en git le repository est mal organisé et nous n'avions pas de plan précis. Pour nous organisé nous avons utilisé un simple schéma des différents fichiers/méthodes et spécification à créer et nous nous sommes adapté en modifiant ce schéma au fur et à mesure du projet.
-![Schéma](https://github.com/IchikyOtsu/test/blob/56bb10ed64478b940aa10e0a4c4b49ebfa8b1d23/image.png)
+### Informations sur le Repository
+- **URL du Repository** : [Merced'OS Repository](https://github.com/IchikyOtsu/Merced-os/tree/Programme)
+- **Contributeurs** :
+  - [Alois Charlier](https://github.com/Alocrl)
+  - [Gaëtan Carbonnelle](https://github.com/gaggaetan)
+  - [Noel Junior Yando](https://github.com/Yanstart)
 
-## Contribution et Commits
-### Mes Contributions : 
-[Commit N°1](https://github.com/IchikyOtsu/Merced-os/commit/280edfb814aece408b321cc2f42d7982fd442b9c) : correction du tri + détachement de la mémoire part et sauvegarde dans le csv. + nouveau logo ascii.
-[Commit N°2](https://github.com/IchikyOtsu/Merced-os/commit/3b2fc01dd2634665df319ce0925d35ab2d9ec915) : Changement de la logique des tours pour y inclure l'affichage et les forks.
+### Workflow et Utilisation du Repository
+Notre branche principale est `codeProg`, qui contient le code fonctionnel. Comme nous avions une expérience limitée en Git au début du projet, l'organisation du repository était assez basique. Nous avons planifié notre travail en utilisant un schéma simple des fichiers, des méthodes et des spécifications à créer, que nous avons ajusté tout au long du projet.
+- **Schéma de Planification** : ![Schéma du Projet](https://github.com/IchikyOtsu/test/blob/56bb10ed64478b940aa10e0a4c4b49ebfa8b1d23/image.png)
 
-### Autres contributions : 
-On a tous beaucoup contribué [(63 commits sur la branche programme)](https://github.com/IchikyOtsu/Merced-os/commits/Programme/), voilà le liens des commits.
+### Contribution et Commits
+#### Mes Contributions :
+- [Commit N°1](https://github.com/IchikyOtsu/Merced-os/commit/280edfb814aece408b321cc2f42d7982fd442b9c) : Correction du tri, gestion de la mémoire et ajout d'un nouveau logo ASCII.
+- [Commit N°2](https://github.com/IchikyOtsu/Merced-os/commit/3b2fc01dd2634665df319ce0925d35ab2d9ec915) : Modification de la logique des tours, intégration de l'affichage et utilisation des forks.
 
-## Interaction avec le Repository depuis le Client
-J'ai d'abord installé GIT sur mon CMD windows et j'utilise également git bash.
+#### Contributions Collectives :
+Nous avons tous activement contribué au projet avec un total de [63 commits sur la branche programme](https://github.com/IchikyOtsu/Merced-os/commits/Programme).
 
-### Clonage du Repository : 
-En utilisant la commande `git clone [liens du repository]` j'ai copié et lié le répository dans un fichier de mon PC.
+### Interaction avec le Repository depuis le Client
+J'ai installé Git sur mon terminal Windows et j'utilise également Git Bash.
 
-### Commit, Push et Pull : 
-J'utilise VSCODE avec l'extension pour github, elle me permet de faire des commits via l'icone ![](https://github.com/IchikyOtsu/test/blob/773e4c24966e5005374f4e8a6735e97138112143/Capture%20d'%C3%A9cran%202023-12-13%20010349.png) de la je peux pull pour mettre à jour mon repository local et push pour envoyer les modification au repository github. J'utilise les deux commandes `git pull` et `git push`.
+#### Clonage du Repository :
+Pour cloner le repository, j'ai utilisé la commande suivante :
+`git clone https://github.com/IchikyOtsu/Merced-os.git`
 
+#### Commit, Push et Pull :
+J'utilise Visual Studio Code avec l'extension GitHub. Cela me permet de faire des commits en utilisant l'icône !
+[GitHub Commit Icon](https://github.com/IchikyOtsu/test/blob/773e4c24966e5005374f4e8a6735e97138112143/Capture%20d'%C3%A9cran%202023-12-13%20010349.png). 
+Je peux ensuite exécuter `git pull` pour mettre à jour mon repository local et `git push` pour envoyer les modifications sur GitHub.
