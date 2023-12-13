@@ -32,7 +32,7 @@ Pour cloner le repository, j'ai utilisé la commande suivante :
 `git clone https://github.com/IchikyOtsu/Merced-os.git`
 
 #### Commit, Push et Pull :
-J'utilise Visual Studio Code avec l'extension GitHub. Cela me permet de faire des commits en utilisant l'icône !
+J'utilise Visual Studio Code avec l'extension GitHub. Cela me permet de faire des commits et de visualiser les changements en utilisant l'icône :
 
 ![https://github.com/IchikyOtsu/test/blob/773e4c24966e5005374f4e8a6735e97138112143/Capture%20d'%C3%A9cran%202023-12-13%20010349.png](https://github.com/IchikyOtsu/test/blob/773e4c24966e5005374f4e8a6735e97138112143/Capture%20d'%C3%A9cran%202023-12-13%20010349.png)
 
