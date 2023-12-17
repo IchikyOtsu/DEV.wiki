@@ -84,7 +84,7 @@ L'incident observé s'articule autour d'un problème de résolution DNS au sein 
 
 Pour investiguer plus en profondeur, une capture de trafic réseau avec Wireshark a été réalisée pendant une tentative de résolution DNS pour `www.formation.lab`. L'analyse des paquets capturés a mis en évidence que le serveur DNS ne retournait pas l'adresse IP correcte du site intranet, mais une adresse erronée ou non attribuée. De plus, la commande `nslookup` appliquée à `www.formation.lab` a corroboré ce constat, confirmant que le serveur DNS ne répondait pas avec l'adresse IP attendue pour le serveur web de l'intranet. Ce comportement indique une configuration incorrecte ou un dysfonctionnement dans le serveur DNS, empêchant la résolution adéquate des noms de domaines internes.
 
-Plus précisément la zone formation.lab dans le resolver n'a pas été configurer pour être redirigé vers le SOA.
+Plus précisément la zone formation.lab dans le resolver n'a pas été configuré pour être redirigé vers le SOA.
 
 ## Proposition de solution : 
 
