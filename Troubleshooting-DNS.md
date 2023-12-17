@@ -65,6 +65,7 @@ La commande links me permet de vérifier si la résolution DNS et la connexion i
 
 ![nslookup](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184247.png)
 
+## Symptôme Collectés
 Suite au démarrage de la simulation et des services DHCP, DNS et SOA, j'ai testé la connexion Internet de `client1` et la fonctionnalité du serveur DNS en utilisant `ping` avec l'adresse IP de `www.google.com`. Le client avait signalé des problèmes d'accès à un site de l'intranet de l'entreprise et non pas à l'internet. 
 
 Pour confirmer ce souci, j'ai réalisé un ping vers `www.formation.lab`, constatant effectivement un problème de résolution de cette URL. Afin d'approfondir l'analyse, j'ai lancé une capture Wireshark sur le réseau et effectué un nouveau ping pour examiner les réponses du DNS. Cette démarche a révélé que le DNS ne renvoie pas l'adresse IP correcte du serveur de l'intranet, mais une adresse différente. De plus, l'utilisation de `nslookup` sur `www.formation.lab` a confirmé que le serveur DNS ne fournissait pas l'adresse IP attendue du serveur web de l'intranet.
@@ -75,4 +76,26 @@ On peut l'observer avec la commande nslookup [www.formation.lab](http://www.form
 
 ![nslookup](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184247.png)
 
+## Explication : 
 
+**Explication du Problème**
+
+L'incident observé s'articule autour d'un problème de résolution DNS au sein de l'intranet de l'entreprise. Initialement, le test de connectivité avec `ping` sur l'adresse IP de `www.google.com` a confirmé le fonctionnement du serveur DNS pour des requêtes externes. Cependant, un problème est apparu lorsque le client a signalé une incapacité à accéder à un site spécifique de l'intranet, `www.formation.lab`. Un test de `ping` vers cette URL a révélé un échec de résolution, indiquant que le serveur DNS ne parvenait pas à associer correctement l'URL avec son adresse IP correspondante au sein du réseau interne.
+
+Pour investiguer plus en profondeur, une capture de trafic réseau avec Wireshark a été réalisée pendant une tentative de résolution DNS pour `www.formation.lab`. L'analyse des paquets capturés a mis en évidence que le serveur DNS ne retournait pas l'adresse IP correcte du site intranet, mais une adresse erronée ou non attribuée. De plus, la commande `nslookup` appliquée à `www.formation.lab` a corroboré ce constat, confirmant que le serveur DNS ne répondait pas avec l'adresse IP attendue pour le serveur web de l'intranet. Ce comportement indique une configuration incorrecte ou un dysfonctionnement dans le serveur DNS, empêchant la résolution adéquate des noms de domaine internes.
+
+Plus précisément la zone formation.lab dans le resolver n'a pas été configurer pour être redirigé vers le SOA.
+
+## Proposition de solution : 
+
+Pour résoudre ce souci, on va devoir modifier la configuration du serveur DNS pour lui ajouter la zone formation.lab qui va rediriger la requête vers le serveur SOA, afin que celui-ci puisse bien traiter la demande et rendre la bonne adresse IP demandée. Le fichier à modifier est le `etc/bind/named.conf`.
+
+![zone conf](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20190343.png)
+
+Maintenant le ping sur www.formation.lab fonctionne, sur la trace wireshark on peux même vérifier que l'ip est bien renvoyée.
+
+![ping](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20191037.png)
+
+# Situation 3
+## Outils
+Les même que pour la [situation 1](https://github.com/IchikyOtsu/DEV/wiki/Troubleshooting-DNS#1-ifconfig) et la [situation 2](https://github.com/IchikyOtsu/DEV/wiki/Troubleshooting-DNS#outils-1).
