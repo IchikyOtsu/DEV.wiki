@@ -57,10 +57,22 @@ La commande links me permet de vérifier si la résolution DNS et la connexion i
 
 ![Links](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20183348.png)
 
+# Situation 2
+## Outils
 
+* Tout ceux utilisé dans la première situation.
+* **nslookup** : La commande `nslookup `est utilisée pour trouver l'adresse IP correspondant à une URL donnée, et inversement. Cet outil est particulièrement utile pour confirmer que le DNS peut résoudre une URL en son adresse IP associée. J'ai utilisé `nslookup `sur le client afin de tester si le serveur DNS arrivait à localiser l'adresse IP du site www.formation.lab.
 
+![nslookup](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184247.png)
 
+Suite au démarrage de la simulation et des services DHCP, DNS et SOA, j'ai testé la connexion Internet de `client1` et la fonctionnalité du serveur DNS en utilisant `ping` avec l'adresse IP de `www.google.com`. Le client avait signalé des problèmes d'accès à un site de l'intranet de l'entreprise et non pas à l'internet. 
 
+Pour confirmer ce souci, j'ai réalisé un ping vers `www.formation.lab`, constatant effectivement un problème de résolution de cette URL. Afin d'approfondir l'analyse, j'ai lancé une capture Wireshark sur le réseau et effectué un nouveau ping pour examiner les réponses du DNS. Cette démarche a révélé que le DNS ne renvoie pas l'adresse IP correcte du serveur de l'intranet, mais une adresse différente. De plus, l'utilisation de `nslookup` sur `www.formation.lab` a confirmé que le serveur DNS ne fournissait pas l'adresse IP attendue du serveur web de l'intranet.
 
+![request](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184939.png)
+
+On peut l'observer avec la commande nslookup [www.formation.lab](http://www.formation.lab/) qui n'abouti pas.
+
+![nslookup](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184247.png)
 
 
