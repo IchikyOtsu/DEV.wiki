@@ -65,7 +65,7 @@ La commande links me permet de vérifier si la résolution DNS et la connexion i
 
 ![nslookup](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20184247.png)
 
-## Symptôme Collectés
+## Symptômes Collectés
 Suite au démarrage de la simulation et des services DHCP, DNS et SOA, j'ai testé la connexion Internet de `client1` et la fonctionnalité du serveur DNS en utilisant `ping` avec l'adresse IP de `www.google.com`. Le client avait signalé des problèmes d'accès à un site de l'intranet de l'entreprise et non pas à l'internet. 
 
 Pour confirmer ce souci, j'ai réalisé un ping vers `www.formation.lab`, constatant effectivement un problème de résolution de cette URL. Afin d'approfondir l'analyse, j'ai lancé une capture Wireshark sur le réseau et effectué un nouveau ping pour examiner les réponses du DNS. Cette démarche a révélé que le DNS ne renvoie pas l'adresse IP correcte du serveur de l'intranet, mais une adresse différente. De plus, l'utilisation de `nslookup` sur `www.formation.lab` a confirmé que le serveur DNS ne fournissait pas l'adresse IP attendue du serveur web de l'intranet.
@@ -99,3 +99,12 @@ Maintenant le ping sur www.formation.lab fonctionne, sur la trace wireshark on p
 # Situation 3
 ## Outils
 Les même que pour la [situation 1](https://github.com/IchikyOtsu/DEV/wiki/Troubleshooting-DNS#1-ifconfig) et la [situation 2](https://github.com/IchikyOtsu/DEV/wiki/Troubleshooting-DNS#outils-1).
+
+## Symptômes collectés
+Une fois les serveurs lancé j'ai essayer plusieurs ping sans succès, en fouillant un peu dans SOA j'ai remarqué qu'au démarrage du serveur SOA, il y a une erreur qui signifie que la zone formation.lab n'a pas pu se démarrer correctement.
+
+[eza](https://github.com/IchikyOtsu/DEV)
+
+## Explication du bug
+
+Après avoir identifié le problème, j'ai examiné le fichier de zone DNS situé dans `etc/bind/formation.lab`. En comparant ce fichier avec les fichiers SOA fonctionnels de nos travaux pratiques, j'ai détecté certaines erreurs. Notamment, le nom de domaine dans le fichier problématique manquait d'un point final, qui est essentiel pour signaler la fin du domaine dans la zone DNS. De plus, la ligne `@ IN MX 10 mail` devait être corrigée en `@ IN MX 10 mail.formation.lab.`, pour spécifier explicitement le nom de domaine complet. Suite à ces ajustements, il a été possible de redémarrer le SOA sans incident. Pour vérifier le succès de ces corrections, j'ai effectué un test avec `ping` sur `www.formation.lab` depuis le client, afin de confirmer sa capacité à se connecter à l'intranet. Il était également pertinent de contrôler si le SOA renvoyait correctement l'adresse IP associée à l'URL `www.formation.lab`, qui est `192.168.0.4`.
