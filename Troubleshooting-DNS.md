@@ -103,8 +103,8 @@ Les même que pour la [situation 1](https://github.com/IchikyOtsu/DEV/wiki/Troub
 ## Symptômes collectés
 Une fois les serveurs lancé j'ai essayer plusieurs ping sans succès, en fouillant un peu dans SOA j'ai remarqué qu'au démarrage du serveur SOA, il y a une erreur qui signifie que la zone formation.lab n'a pas pu se démarrer correctement.
 
-![eza](https://github.com/IchikyOtsu/DEV)
+![eza](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'%C3%A9cran%202023-12-17%20191909.png)
 
-## Explication du bug
+## Explication du problème et résolution
 
 Après avoir identifié le problème, j'ai examiné le fichier de zone DNS situé dans `etc/bind/formation.lab`. En comparant ce fichier avec les fichiers SOA fonctionnels de nos travaux pratiques, j'ai détecté certaines erreurs. Notamment, le nom de domaine dans le fichier problématique manquait d'un point final, qui est essentiel pour signaler la fin du domaine dans la zone DNS. De plus, la ligne `@ IN MX 10 mail` devait être corrigée en `@ IN MX 10 mail.formation.lab.`, pour spécifier explicitement le nom de domaine complet. Suite à ces ajustements, il a été possible de redémarrer le SOA sans incident. Pour vérifier le succès de ces corrections, j'ai effectué un test avec `ping` sur `www.formation.lab` depuis le client, afin de confirmer sa capacité à se connecter à l'intranet. Il était également pertinent de contrôler si le SOA renvoyait correctement l'adresse IP associée à l'URL `www.formation.lab`, qui est `192.168.0.4`.
