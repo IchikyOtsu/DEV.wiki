@@ -47,7 +47,7 @@
 Afin d'examiner le souci relatif au DNS, l'outil Wireshark s'avère utile pour contrôler si le serveur DHCP communique adéquatement toutes les informations réseau essentielles, y compris l'adresse IP du serveur DNS, lorsqu'un client requiert une adresse IP. Cette vérification nécessite l'initiation d'une capture réseau via Wireshark, suivie d'une nouvelle sollicitation d'adresse IP auprès du serveur DHCP, processus réalisable par la commande `dhclient -r | dhclient`. Une fois cette opération effectuée, l'analyse des données saisies par Wireshark révèle effectivement une lacune : le serveur DHCP omet de fournir les détails relatifs au DNS.
 
 ## Proposition de Solution : 
-La solution au problème du serveur DHCP qui ne transmet pas l'adresse IP du serveur DNS consiste en une simple modification du fichier de configuration `etc/dhcp/dhcpd.conf`. En ajoutant la ligne option domain-name-servers `192.168.0.1`;, cette action spécifie explicitement que l'adresse IP du serveur DNS sur le réseau est `192.168.0.1`.
+La solution au problème du serveur DHCP qui ne transmet pas l'adresse IP du serveur DNS consiste en une simple modification du fichier de configuration `etc/dhcp/dhcpd.conf`. En ajoutant la ligne `option domain-name-servers 192.168.0.1`;, cette action spécifie explicitement que l'adresse IP du serveur DNS sur le réseau est `192.168.0.1`.
 
 
 
