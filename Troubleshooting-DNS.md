@@ -28,7 +28,7 @@
 - **Description**: Ouvre un site web via une URL en ligne de commande, vérifiant ainsi la connexion internet et la conversion d'URL en adresse IP par le serveur DNS.
 - **Utilisation Personnelle**: Employé après la résolution du bug pour confirmer la connectivité internet de `client1`.
 
-![Image représentant l'utilisation de la commande Links](image_link)
+**Voir proposition de solution.**
 
 ### 5. Wireshark
 - **Description**: Application d'analyse des paquets réseau, permettant de lire leur contenu et de détecter des erreurs dans les protocoles applicatifs.
