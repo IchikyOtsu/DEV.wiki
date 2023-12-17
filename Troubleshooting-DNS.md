@@ -103,7 +103,7 @@ Les même que pour la [situation 1](https://github.com/IchikyOtsu/DEV/wiki/Troub
 ## Symptômes collectés
 Une fois les serveurs lancé j'ai essayer plusieurs ping sans succès, en fouillant un peu dans SOA j'ai remarqué qu'au démarrage du serveur SOA, il y a une erreur qui signifie que la zone formation.lab n'a pas pu se démarrer correctement.
 
-[eza](https://github.com/IchikyOtsu/DEV)
+![eza](https://github.com/IchikyOtsu/DEV)
 
 ## Explication du bug
 
