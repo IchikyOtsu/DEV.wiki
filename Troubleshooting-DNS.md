@@ -41,7 +41,7 @@
 
 * Après démarrage de la simulation et des services DHCP et DNS, un test avec client1 a été réalisé.
 * Utilisation de la commande ping avec l'IP `8.8.8.8` ([www.google.com](http://www.google.com/)) pour tester la connectivité internet.
-* J'ai ensuite observer le fichier `/etc/resolv.conf`, aucun DNS n'as été configurer, pour accéder à un DNS il faut alors que DHCP lui transmette l'ip du serveur DNS.
+* J'ai ensuite observé le fichier `/etc/resolv.conf`, aucun DNS n'a été configuré, pour accéder à un DNS il faut alors que DHCP lui transmette l'IP du serveur DNS.
 
 ## Explication du problème : 
 Afin d'examiner le souci relatif au DNS, l'outil Wireshark s'avère utile pour contrôler si le serveur DHCP communique adéquatement toutes les informations réseau essentielles, y compris l'adresse IP du serveur DNS, lorsqu'un client requiert une adresse IP. Cette vérification nécessite l'initiation d'une capture réseau via Wireshark, suivie d'une nouvelle sollicitation d'adresse IP auprès du serveur DHCP, processus réalisable par la commande `dhclient -r | dhclient`. Une fois cette opération effectuée, l'analyse des données saisies par Wireshark révèle effectivement une lacune : le serveur DHCP omet de fournir les détails relatifs au DNS.
