@@ -49,7 +49,11 @@ Afin d'examiner le souci relatif au DNS, l'outil Wireshark s'avère utile pour c
 ## Proposition de Solution : 
 La solution au problème du serveur DHCP qui ne transmet pas l'adresse IP du serveur DNS consiste en une simple modification du fichier de configuration `etc/dhcp/dhcpd.conf`. En ajoutant la ligne `option domain-name-servers 192.168.0.1`;, cette action spécifie explicitement que l'adresse IP du serveur DNS sur le réseau est `192.168.0.1`.
 
+Après avoir ajouter l'option, DHCP transmet enfin le domain name server : 
+![Wireshark resolv](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20183114.png)
 
+La commande links me permet de vérifier si la résolution DNS et la connexion internet fonctionne correctement et le résultat est plutôt probant : 
+![Links](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20183348.png)
 
 
 
