@@ -92,7 +92,7 @@ Pour résoudre ce souci, on va devoir modifier la configuration du serveur DNS p
 
 ![zone conf](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20190343.png)
 
-Maintenant le ping sur www.formation.lab fonctionne, sur la trace wireshark on peux même vérifier que l'ip est bien renvoyée.
+Maintenant le ping sur www.formation.lab fonctionne, sur la trace wireshark on peut même vérifier que l'IP est bien renvoyée.
 
 ![ping](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-17%20191037.png)
 
