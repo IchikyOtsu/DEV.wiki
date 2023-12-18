@@ -43,3 +43,9 @@
 - Après ces modifications, Apache démarre correctement et utilise les pages web sur le port standard HTTP (80). Les requêtes au serveur retournent les pages web configurées sans erreur.
 
 ![Plsu erreur](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20173741.png)
+
+# Situation 1
+## Outils
+
+## Symptômes Collectés
+
