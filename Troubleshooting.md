@@ -39,8 +39,12 @@
 
 ## Symptômes Collectés
 * Apache2 ne démarre pas, ce qui laisse à penser que le service web n'est pas opérationnel. 
+
 ![apache2](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20121359.png)
 
+* Il est noté que la config Multi-Processing Module n'est pas chargé. Les MPM sont responsables de la gestion des connexions réseau et des requêtes HTTP dans Apache. Le problème vient donc probablement de la configuration MPM.
+
+* 
 ## Explication du problème : 
 
 
