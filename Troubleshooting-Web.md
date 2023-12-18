@@ -48,11 +48,8 @@
 # Situation 2
 
 ## Outils Utilisés
-- Serveur Apache
-- Commande `apache2ctl`
-- Commande `links`
-- Wireshark pour l'analyse des paquets
-- Commande `a2enmod`
+- Commande Links comme [dans la situation 1.](https://github.com/IchikyOtsu/DEV/wiki/Troubleshooting-Web#outils)
+- Wireshark : Application d'analyse des paquets réseau, permettant de lire leur contenu et de détecter des erreurs dans les protocoles applicatifs. Je l'ai utilisé pour analyser les requêtes HTTP afin de voir la différence entre les deux commandes (avec et sans /index.html)
 
 ## Symptômes Collectés
 - Après le démarrage des services DNS, DHCP, SOA et WWW, une anomalie a été observée lors de l'utilisation de la commande `links http://www.formation.lab`.
