@@ -40,4 +40,6 @@
   2. Modifier le fichier de configuration `apache2.conf` pour corriger la directive `Listen 8080` en `Listen 80`.
 
 ## Résultats Attendus
-- Après ces modifications, Apache devrait démarrer correctement et servir les pages web sur le port standard HTTP (80). Les requêtes au serveur devraient retourner les pages web configurées sans erreur.
+- Après ces modifications, Apache démarre correctement et utilise les pages web sur le port standard HTTP (80). Les requêtes au serveur retournent les pages web configurées sans erreur.
+
+![Plsu erreur](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20173741.png)
