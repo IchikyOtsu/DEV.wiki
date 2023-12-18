@@ -1,6 +1,6 @@
 
 
-### Introduction
+## Introduction
 
 Le protocole de contrôle de transmission (TCP) est un pilier de la communication réseau moderne, garantissant une transmission de données fiable et gérant la congestion du réseau. Cette synthèse explore les mécanismes avancés de TCP, en se concentrant sur deux aspects : la fiabilité (TRANSP-1) et le contrôle de la congestion (TRANSP-2).
 
@@ -34,11 +34,11 @@ TCP utilise un mécanisme basé sur une fenêtre pour contrôler la quantité de
 1. **Notification de Congestion Explicite (ECN) :** Les routeurs informent les émetteurs d'une congestion imminente, leur permettant d'ajuster leur taux de transmission.
 2. **Perte de Paquets :** TCP interprète la perte de paquets comme un signe de congestion, déclenchant des mécanismes de contrôle de congestion.
 
-### Conclusion
+## Conclusion
 
 Les mécanismes avancés de TCP pour la fiabilité et le contrôle de la congestion sont essentiels pour garantir une communication réseau efficace et stable. En s'ajustant dynamiquement aux conditions du réseau, TCP fournit une base robuste pour la communication sur Internet.
 
-### Bibliographie
+## Bibliographie
 
 1. Anand Seetharam. (2019, 17 juin). TCP Congestion Control [Vidéo]. YouTube. [Lien](https://www.youtube.com/watch?v=kRS4J-m5n04)
 2. Contributeurs aux projets Wikimedia. (2002, 26 juillet). Transmission Control Protocol — Wikipédia. [Lien](https://fr.wikipedia.org/wiki/Transmission_Control_Protocol)
