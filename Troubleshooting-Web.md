@@ -44,22 +44,49 @@
 
 ![Plsu erreur](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20173741.png)
 
-# Situation 1
-## Outils
+
+# Situation 2
+
+## Outils Utilisés
+- Serveur Apache
+- Commande `apache2ctl`
+- Commande `links`
+- Wireshark pour l'analyse des paquets
+- Commande `a2enmod`
 
 ## Symptômes Collectés
-Après avoir démarrer tout les services (DNS, DHCP, SOA, WWW) , j’ai voulu expérimenter ce que la cliente disait ne pas fonctionner.
+- Après le démarrage des services DNS, DHCP, SOA et WWW, une anomalie a été observée lors de l'utilisation de la commande `links http://www.formation.lab`.
+- L'URL mentionnée renvoyait une erreur 404, tandis que l'ajout de `/index.html` à l'URL (`http://www.formation.lab/index.html`) résolvait cette erreur.
 
-En effet, la commande `links http://www.formation.lab` envoie une erreur et l'ajout de `/index.html` répare cette erreur 404. 
-![erreur 404](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20174906.png)
+  ![Erreur 404](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20174906.png)
 
-Pour observer et comprendre j'ai utilisé Wireshark et analyser les traces en fonction de l'utilisation de la commande. Pour la requête avec l’URL `http://www.formation.lab/index.html` on peut voir en suivant le
-Stream TCP que que le client en rouge a fait une requête GET avec comme route de fichier /index.html
-et le protocole HTML1.1, suite à cela on à l’host qui spécifie le nom de domaine du serveur
-avec www.formation.lab. Ensuite le serveur en bleu va répondre par une requête 200 qui veut
-dire que tout est bon avec le contenu du ficher par la suite.
+- L'utilisation de Wireshark a révélé que lors de l'accès à `http://www.formation.lab/index.html`, le client effectuait une requête GET réussie, tandis que l'accès à `http://www.formation.lab` sans spécifier `index.html` entraînait une réponse 404 du serveur.
 
-Cependant la commande `http://www.formation.lab`, le client envoie cette même requête sans spécifier le fichier index.html mais le serveur lui répond que la ressource est introuvable avec l'erreur 404. 
+  ![Wireshark - Succès](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175603.png)
 
-![wireshark found](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175603.png)
-![wireshark no found](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175650.png)
+  ![Wireshark - Échec](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175650.png)
+
+## Analyse et Explication du Problème
+- Le problème identifié réside dans la configuration d'Apache. Lorsqu'une URL spécifique n'est pas fournie, Apache doit être configuré pour servir un fichier par défaut, généralement `index.html`. La configuration actuelle ne spécifiait pas ce comportement, entraînant des erreurs 404 pour les requêtes sans chemin de fichier spécifique.
+- De plus, après avoir corrigé le problème initial, le contenu HTML était servi comme texte brut, indiquant un problème avec la gestion des types MIME par Apache.
+
+## Proposition de Solution
+1. **Configuration de `DirectoryIndex` dans Apache** :
+   - Ajout de la directive `DirectoryIndex index.html` dans `apache2.conf`. Cette directive indique à Apache de servir automatiquement `index.html` lorsqu'aucun fichier spécifique n'est demandé dans l'URL.
+   - Exemple d'ajout dans `apache2.conf` :
+     ```
+     DirectoryIndex index.html
+     ```
+2. **Activation du Module `dir`** :
+   - Exécution de `a2enmod dir` pour activer le module gérant `DirectoryIndex`. Ce module est essentiel pour que la directive `DirectoryIndex` fonctionne correctement.
+
+3. **Résolution du Problème de Type MIME** :
+   - Activation du module `mime` avec `a2enmod mime`. Ce module est nécessaire pour que Apache puisse correctement identifier et servir les fichiers HTML avec le type MIME `text/html`.
+
+4. **Redémarrage d'Apache** :
+   - Redémarrage du serveur Apache avec `apache2ctl start` pour appliquer les modifications.
+
+5. **Vérification** :
+   - Test de l'accès à `http://www.formation.lab` via la commande `links` pour confirmer que la page s'affiche correctement et que le problème est résolu.
+
+
