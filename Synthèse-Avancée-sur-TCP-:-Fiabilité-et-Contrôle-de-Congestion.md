@@ -43,9 +43,7 @@ Les mécanismes avancés de TCP pour la fiabilité et le contrôle de la congest
 1. Anand Seetharam. (2019, 17 juin). TCP Congestion Control [Vidéo]. YouTube. [Lien](https://www.youtube.com/watch?v=kRS4J-m5n04)
 2. Contributeurs aux projets Wikimedia. (2002, 26 juillet). Transmission Control Protocol — Wikipédia. [Lien](https://fr.wikipedia.org/wiki/Transmission_Control_Protocol)
 3. Donnelly, J. (n.d.). Congestion du réseau (pourquoi vos transferts de fichiers sont lents) - MASV. [Lien](https://massive.io/fr/transfert-de-fichiers/congestion-reseau-transferts-de-fichiers-lents/#network-congestion)
-4. E, B. (n.d.). RFC
-
- 5681 : TCP Congestion Control. IETF Datatracker. [Lien](https://datatracker.ietf.org/doc/html/rfc5681#section-4)
+4. E, B. (n.d.). RFC5681 : TCP Congestion Control. IETF Datatracker. [Lien](https://datatracker.ietf.org/doc/html/rfc5681#section-4)
 5. Ghassan, D. (n.d.). Exploration et évaluation des techniques traditionnelles de contrôle de congestion TCP. [Lien](https://www.researchgate.net/figure/Fast-retransmit-mechanism-of-Tahoe_fig1_257517254)
 6. Jean-Patrick, G. (n.d.). Protocole de transport TCP/IP (Université de Lyon). [PDF](https://perso.univ-lyon1.fr/jean-patrick.gelas/img/tcp.pdf)
 7. TenDotOne. (2023, 16 mai). TCP Congestion Control Explained Part - 2 [Wireshark] Algorithme | Démarrage lent | Évitement de la Congestion [Vidéo]. YouTube. [Lien](https://www.youtube.com/watch?v=luF5MWuw1DY)
