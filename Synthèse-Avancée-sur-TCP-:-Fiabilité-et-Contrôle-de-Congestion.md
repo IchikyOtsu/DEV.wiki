@@ -6,31 +6,31 @@ Le protocole de contrôle de transmission (TCP) est un pilier de la communicatio
 
 ## I. Mécanismes de Fiabilité dans TCP (TRANSP-1)
 
-#### A. Détection et Correction d'Erreurs
+### A. Détection et Correction d'Erreurs
 TCP utilise des sommes de contrôle pour détecter les erreurs dans les paquets de données. En cas d'erreur, le paquet est rejeté et attendu en retransmission.
 
-#### B. Numéros de Séquence et Accusés de Réception
+### B. Numéros de Séquence et Accusés de Réception
 Chaque octet de données est numéroté séquentiellement, et les récepteurs envoient des paquets d'accusé de réception (ACK) pour confirmer la réception. Les ACK manquants déclenchent des retransmissions.
 
-#### C. Stratégies de Retransmission
+### C. Stratégies de Retransmission
 TCP utilise plusieurs stratégies pour la retransmission des données :
 1. **Retransmission basée sur un délai d'attente :** Si un ACK n'est pas reçu dans un délai spécifique, les données sont renvoyées.
 2. **Accusé de réception Dupliqué :** Cela déclenche une retransmission avant l'expiration du délai, augmentant l'efficacité.
 
-#### D. Contrôle de Flux
+### D. Contrôle de Flux
 TCP utilise un mécanisme basé sur une fenêtre pour contrôler la quantité de données envoyées avant de requérir un accusé de réception, empêchant le débordement du tampon chez le récepteur.
 
 ## II. Contrôle de la Congestion dans TCP (TRANSP-2)
 
-#### A. Démarrage Lent et Évitement de la Congestion
+### A. Démarrage Lent et Évitement de la Congestion
 1. **Démarrage Lent (Slow Start) :** TCP commence la transmission avec un faible débit, augmentant exponentiellement jusqu'au premier événement de perte ou à l'atteinte du seuil.
 2. **Évitement de la Congestion :** Au-delà du seuil, la taille de la fenêtre croît linéairement, évitant une congestion brusque.
 
-#### B. Retransmission Rapide et Récupération Rapide
+### B. Retransmission Rapide et Récupération Rapide
 1. **Retransmission Rapide (Fast Retransmit) :** En détectant un paquet manquant via des ACKs dupliqués, TCP renvoie le paquet sans attendre l'expiration du délai.
 2. **Récupération Rapide (Fast Recovery) :** Après une retransmission rapide, TCP entre dans cette phase, réduisant moins dramatiquement la fenêtre de congestion qu'après un délai d'expiration, accélérant ainsi la récupération.
 
-#### C. Signalisation de la Congestion du Réseau
+### C. Signalisation de la Congestion du Réseau
 1. **Notification de Congestion Explicite (ECN) :** Les routeurs informent les émetteurs d'une congestion imminente, leur permettant d'ajuster leur taux de transmission.
 2. **Perte de Paquets :** TCP interprète la perte de paquets comme un signe de congestion, déclenchant des mécanismes de contrôle de congestion.
 
