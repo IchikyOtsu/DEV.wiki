@@ -38,8 +38,8 @@
 
 
 ## Symptômes Collectés
-
-
+* Apache2 ne démarre pas, ce qui laisse à penser que le service web n'est pas opérationnel. 
+[apache2](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20092203.png)
 
 ## Explication du problème : 
 
