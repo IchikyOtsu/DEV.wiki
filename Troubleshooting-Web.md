@@ -1,0 +1,42 @@
+* **Nom** : Delcroix
+* **Prénom** : Brice
+* **Classe** : 2TL2
+* **Date** : 17-12-2023
+
+# Situation 1
+
+## Outils
+- Commande `links`
+
+## Symptômes Collectés
+- Après avoir démarré les serveurs DNS, DHCP et SOA, j'ai essayé de démarrer le serveur web avec la commande `apache2ctl start`, mais Apache2 ne démarrait pas.
+- Un message d'erreur indiquait que le module Multi-Processing Module (MPM) n'était pas chargé. Les MPM sont essentiels pour la gestion des connexions réseau et des requêtes HTTP dans Apache. Ceci suggérait un problème de configuration MPM.
+
+  ![Capture d'écran de l'erreur Apache2](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20121359.png)
+
+- J'ai résolu le problème en créant le dossier `/etc/apache2/mods-enabled`, qui était manquant et empêchait l'activation des modules nécessaires.
+- J'ai activé les modules avec les commandes suivantes :
+  ```bash
+  a2enmod mpm_prefork
+  a2enmod authz_core
+  ```
+
+- Après avoir lancé Apache avec succès, l'utilisation de la commande `links` ne renvoyait pas la page attendue. En examinant le fichier de configuration Apache, j'ai constaté que le serveur écoutait sur le port 8080 au lieu du port 80 standard pour HTTP.
+
+## Analyse et Explication du Problème
+- Le problème initial était dû à l'absence des dossiers `mods-enabled` et `sites-enabled`, ce qui empêchait l'activation des modules et des sites, et par conséquent, le bon fonctionnement d'Apache.
+- Une erreur de configuration a été identifiée concernant le port d'écoute d'Apache, configuré sur le port 8080 au lieu du port 80 standard pour HTTP.
+
+## Proposition de Solution
+- Pour résoudre ces problèmes :
+  1. Créer les dossiers manquants et activer les modules nécessaires :
+     ```bash
+     mkdir /etc/apache2/mods-enabled
+     mkdir /etc/apache2/sites-enabled
+     a2enmod mpm_prefork
+     a2enmod authz_core
+     ```
+  2. Modifier le fichier de configuration `apache2.conf` pour corriger la directive `Listen 8080` en `Listen 80`.
+
+## Résultats Attendus
+- Après ces modifications, Apache devrait démarrer correctement et servir les pages web sur le port standard HTTP (80). Les requêtes au serveur devraient retourner les pages web configurées sans erreur.
