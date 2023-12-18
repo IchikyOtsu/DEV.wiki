@@ -6,7 +6,7 @@
 # Situation 1
 
 ## Outils
-- Commande `links`
+- Commande `links` : Ouvre un site web via une URL en ligne de commande, vérifiant ainsi la connexion internet et la conversion d'URL en adresse IP par le serveur DNS. Je l'ai utilisée tout du long pour tester le service Web de `www.formation.lab`.
 
 ## Symptômes Collectés
 - Après avoir démarré les serveurs DNS, DHCP et SOA, j'ai essayé de démarrer le serveur web avec la commande `apache2ctl start`, mais Apache2 ne démarrait pas.
