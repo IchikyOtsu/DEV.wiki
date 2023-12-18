@@ -4,7 +4,7 @@
 
 Le protocole de contrôle de transmission (TCP) est un pilier de la communication réseau moderne, garantissant une transmission de données fiable et gérant la congestion du réseau. Cette synthèse explore les mécanismes avancés de TCP, en se concentrant sur deux aspects : la fiabilité (TRANSP-1) et le contrôle de la congestion (TRANSP-2).
 
-### I. Mécanismes de Fiabilité dans TCP (TRANSP-1)
+## I. Mécanismes de Fiabilité dans TCP (TRANSP-1)
 
 #### A. Détection et Correction d'Erreurs
 TCP utilise des sommes de contrôle pour détecter les erreurs dans les paquets de données. En cas d'erreur, le paquet est rejeté et attendu en retransmission.
@@ -20,7 +20,7 @@ TCP utilise plusieurs stratégies pour la retransmission des données :
 #### D. Contrôle de Flux
 TCP utilise un mécanisme basé sur une fenêtre pour contrôler la quantité de données envoyées avant de requérir un accusé de réception, empêchant le débordement du tampon chez le récepteur.
 
-### II. Contrôle de la Congestion dans TCP (TRANSP-2)
+## II. Contrôle de la Congestion dans TCP (TRANSP-2)
 
 #### A. Démarrage Lent et Évitement de la Congestion
 1. **Démarrage Lent (Slow Start) :** TCP commence la transmission avec un faible débit, augmentant exponentiellement jusqu'au premier événement de perte ou à l'atteinte du seuil.
