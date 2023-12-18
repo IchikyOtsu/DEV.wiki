@@ -22,6 +22,7 @@
   ```
 
 - Après avoir lancé Apache avec succès, l'utilisation de la commande `links` ne renvoyait pas la page attendue. En examinant le fichier de configuration Apache, j'ai constaté que le serveur écoutait sur le port 8080 au lieu du port 80 standard pour HTTP.
+![erreur 8080](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20173420.png)
 
 ## Analyse et Explication du Problème
 - Le problème initial était dû à l'absence des dossiers `mods-enabled` et `sites-enabled`, ce qui empêchait l'activation des modules et des sites, et par conséquent, le bon fonctionnement d'Apache.
