@@ -48,4 +48,18 @@
 ## Outils
 
 ## Symptômes Collectés
+Après avoir démarrer tout les services (DNS, DHCP, SOA, WWW) , j’ai voulu expérimenter ce que la cliente disait ne pas fonctionner.
 
+En effet, la commande `links http://www.formation.lab` envoie une erreur et l'ajout de `/index.html` répare cette erreur 404. 
+![erreur 404](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20174906.png)
+
+Pour observer et comprendre j'ai utilisé Wireshark et analyser les traces en fonction de l'utilisation de la commande. Pour la requête avec l’URL `http://www.formation.lab/index.html` on peut voir en suivant le
+Stream TCP que que le client en rouge a fait une requête GET avec comme route de fichier /index.html
+et le protocole HTML1.1, suite à cela on à l’host qui spécifie le nom de domaine du serveur
+avec www.formation.lab. Ensuite le serveur en bleu va répondre par une requête 200 qui veut
+dire que tout est bon avec le contenu du ficher par la suite.
+
+Cependant la commande `http://www.formation.lab`, le client envoie cette même requête sans spécifier le fichier index.html mais le serveur lui répond que la ressource est introuvable avec l'erreur 404. 
+
+![wireshark found](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175603.png)
+![wireshark no found](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20175650.png)
