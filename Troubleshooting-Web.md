@@ -73,7 +73,7 @@
 ## Proposition de Solution
 1. **Configuration de `DirectoryIndex` dans Apache** :
    - Ajout de la directive `DirectoryIndex index.html` dans `apache2.conf`. Cette directive indique à Apache de servir automatiquement `index.html` lorsqu'aucun fichier spécifique n'est demandé dans l'URL.
-   - Exemple d'ajout dans `apache2.conf` :
+   - Ajout dans `apache2.conf` :
      ```
      DirectoryIndex index.html
      ```
@@ -81,7 +81,7 @@
    - Exécution de `a2enmod dir` pour activer le module gérant `DirectoryIndex`. Ce module est essentiel pour que la directive `DirectoryIndex` fonctionne correctement.
 
 3. **Résolution du Problème de Type MIME** :
-   - Activation du module `mime` avec `a2enmod mime`. Ce module est nécessaire pour que Apache puisse correctement identifier et servir les fichiers HTML avec le type MIME `text/html`.
+   - Activation du module `mime` avec `a2enmod mime`. J'ai eu la surprise de voir ma page en HTML brut, ce module est nécessaire pour que Apache puisse correctement identifier et servir les fichiers HTML avec le type MIME `text/html`.
 
 4. **Redémarrage d'Apache** :
    - Redémarrage du serveur Apache avec `apache2ctl start` pour appliquer les modifications.
@@ -89,4 +89,4 @@
 5. **Vérification** :
    - Test de l'accès à `http://www.formation.lab` via la commande `links` pour confirmer que la page s'affiche correctement et que le problème est résolu.
 
-
+![reussi](https://github.com/IchikyOtsu/DEV/blob/main/Capture%20d'écran%202023-12-18%20182432.png)
