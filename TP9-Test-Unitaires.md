@@ -10,4 +10,4 @@
 [Cliquez ici pour le fichier de test](https://github.com/IchikyOtsu/DEV/blob/main/testUnit.py)
 
 ### Liens de la vidéo de démonstration
-[ici](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/EZ-fz9OMBIlPonR4bge1Un4BjGK3R2HzPuHnAsYrPx6UsQ)
+[Cliquez ici](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/EZ-fz9OMBIlPonR4bge1Un4BjGK3R2HzPuHnAsYrPx6UsQ)
