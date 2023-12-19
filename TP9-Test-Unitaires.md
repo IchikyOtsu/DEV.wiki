@@ -1,10 +1,13 @@
 ## Liens utiles
 
 ### Liens vers la classe Fraction : 
-[Cliquez ici](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/reservationManager.py)
+[Cliquez ici](https://github.com/IchikyOtsu/DEV/blob/main/classeFraction.py)
 
 ### Liens vers l'excel des tests
-[Cliquez ici](https://ephec-my.sharepoint.com/:x:/g/personal/he202194_students_ephec_be/EWbekqK-3yRDrhkiW2Lt6vcBpD5W3_WszWhLtkeer_ozEw?e=hVkzfv)
+[Cliquez ici](https://ephec-my.sharepoint.com/:x:/g/personal/he202194_students_ephec_be/EaWfW2fIgiNIuXsqcBlhkiABV5RmRk7aj0GDWLThkq4dAA?e=hrigQL)
 
 ### Liens vers le fichier des tests.
-[Cliquez ici pour le fichier de test](https://github.com/IchikyOtsu/appMondial/blob/Wei/test/test_ReservationManager.py)
+[Cliquez ici pour le fichier de test](https://github.com/IchikyOtsu/DEV/blob/main/testUnit.py)
+
+### Liens de la vidéo de démonstration
+[ici](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/EZ-fz9OMBIlPonR4bge1Un4BjGK3R2HzPuHnAsYrPx6UsQ)
