@@ -9,6 +9,8 @@ File Sorter CLI est un script Python conçu pour organiser automatiquement les f
 - [Utilisation](#utilisation)
 - [Fonctionnalités Avancées](#fonctionnalités-avancées)
 
+## Vidéo de démonstration : 
+[Liens de la vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/ESsVuHcoANdIhHzcIcbdVDMB25J0Qsai9f9_0YZQgHSNrA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sfUSKe)
 ## Installation et Configuration
 
 ### Instructions d'installation
