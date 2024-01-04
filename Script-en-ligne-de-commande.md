@@ -3,18 +3,19 @@
 
 File Sorter CLI est un script Python conçu pour organiser automatiquement les fichiers dans un répertoire donné en fonction de leur extension. Ce programme utilise des fonctionnalités avancées de Python telles que les générateurs, les décorateurs, les fonctions lambda, ainsi que `filter`, `map`, et les expressions régulières.
 
-## Sommaire
-
-- [Installation et Configuration](#installation-et-configuration)
-- [Utilisation](#utilisation)
-- [Fonctionnalités Avancées](#fonctionnalités-avancées)
-
 ## Liens Utiles : 
 [Liens de la vidéo de démonstration ](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/ESsVuHcoANdIhHzcIcbdVDMB25J0Qsai9f9_0YZQgHSNrA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sfUSKe)
 
 [Liens vers le repo GitHub](https://github.com/IchikyOtsu/sortFile)
 
 [Liens vers le fichier principal du code ](https://github.com/IchikyOtsu/sortFile/blob/main/sortfile.py)
+
+## Sommaire
+
+- [Installation et Configuration](#installation-et-configuration)
+- [Utilisation](#utilisation)
+- [Fonctionnalités Avancées](#fonctionnalités-avancées)
+
 ## Installation et Configuration
 
 ### Instructions d'installation
@@ -27,7 +28,7 @@ File Sorter CLI est un script Python conçu pour organiser automatiquement les f
 Pour exécuter le script, ouvrez votre terminal et tapez :
 
 ```bash
-python file_sorter_cli.py
+python sortfile.py
 ```
 
 Suivez les instructions à l'écran pour indiquer le répertoire source des fichiers à trier.
