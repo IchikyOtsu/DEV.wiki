@@ -14,11 +14,12 @@ File Sorter CLI est un script Python conçu pour organiser automatiquement les f
 
 [Liens vers le repo GitHub](https://github.com/IchikyOtsu/sortFile)
 
+[Liens vers le fichier principal du code ](https://github.com/IchikyOtsu/sortFile/blob/main/sortfile.py)
 ## Installation et Configuration
 
 ### Instructions d'installation
 
-1. Clonez le dépôt GitHub : `git clone https://github.com/IchikyOtsu/sortFile/blob/main/sortfile.py`
+1. Clonez le dépôt GitHub : `git clone https://github.com/IchikyOtsu/sortFile`
 2. Installez les dépendances : `pip install prompt_toolkit`
 
 ## Utilisation
