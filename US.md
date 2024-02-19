@@ -1,7 +1,7 @@
 
 ### Epic: Candidature et Sélection
 
-#### US3.1 - Recherche d'Offres
+#### US3.1 - Recherche d'Offres ///(Profil ????)
 - **Titre :** En tant que candidat, je souhaite rechercher des offres d'emploi afin de trouver celles qui correspondent à mes compétences et préférences.
 - **Code Unique :** US3.1
 - **Valeur pour le client :** Permet aux candidats de filtrer et de trouver efficacement des offres qui matchent leurs critères.
@@ -18,6 +18,10 @@
 - **Titre :** En tant qu'entreprise, je souhaite consulter les candidatures reçues pour mes offres d'emploi afin de sélectionner les candidats les plus appropriés.
 - **Code Unique :** US3.3
 - **Valeur pour le client :** Permet aux entreprises de gérer efficacement les candidatures et de procéder à une sélection éclairée.
-- **Description :** L'entreprise accède à un tableau de bord où elle peut voir toutes les candidatures reçues pour chaque offre, les examiner et sélectionner les candidats pour un entretien ou pour le poste.
+- **Description :** L'entreprise accède à un tableau de bord où elle peut voir toutes les candidatures reçues pour chaque offre, les examiner et sélectionner les candidats.
 
-Ces User Stories sont conçues pour être réalisables en une journée de travail, offrant une valeur ajoutée claire pour les clients et les entreprises utilisatrices de la plateforme. La séquence de référence indique l'ordre logique de mise en œuvre, assurant une compréhension claire du flux de travail global.
+#### US3.4 - Validation des Candidatures par l'Entreprise
+- **Titre :** En tant qu'entreprise, je souhaite valider les candidatures reçues pour mes offres d'emploi afin de leurs faire savoir que le contrat est accepté.
+- **Code Unique :** US3.4
+- **Valeur pour le client :** Permet aux entreprises de valider une candidature.
+- **Description :** L'entreprise accède à un tableau de bord où elle peut voir toutes les candidatures reçues pour chaque offre, les examiner et sélectionner les candidats
