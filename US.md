@@ -16,9 +16,6 @@
 
 - **Entreprises :** Elles obtiennent une réponse rapide à leurs offres d'emploi, avec une visibilité claire sur les étudiants qui ont accepté les offres. Cela permet une planification plus efficace et une mise en œuvre rapide des projets ou des tâches temporaires.
 
-**Description Ajustée :**
-L'Epic "Candidature et Sélection" est stratégiquement conçu pour faciliter et accélérer les interactions entre étudiants et entreprises. En se concentrant sur la réponse directe des étudiants aux offres et la gestion efficace de ces engagements, la plateforme élimine les obstacles traditionnels au recrutement temporaire. L'intégration des offres acceptées dans le planning des étudiants et les notifications en temps réel améliorent considérablement la gestion du temps et la coordination entre les parties, contribuant à un environnement de travail temporaire plus dynamique et réactif.
-
 ## User Stories de l'Epic 3 : Candidature et Sélection
 
 ### US3.1 - Acceptation d'Offres par les Étudiants
